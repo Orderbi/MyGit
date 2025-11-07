@@ -1,5 +1,5 @@
 import tkinter as tk
-
+#数学
 root = tk.Tk()
 root.title("订单系统")
 root.geometry("500x500-10-10")
